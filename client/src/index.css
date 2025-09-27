@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root{
+  --padding-x-main:2vw;
+}
+
+.main-px{
+  padding-left: var(--padding-x-main);
+  padding-right: var(--padding-x-main);
+}
